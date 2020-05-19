@@ -2,15 +2,16 @@
   "compilerOptions": {
     "target": "es5",
     "module": "commonjs",
-    "lib": ["es6", "es2015", "dom"],
-    "declaration": true,
+    "lib": ["es6", "es2015"],
     "outDir": "dist",
     "rootDir": "src",
-    "strict": false,
+    "strict": true,
     "types": ["node"],
     "esModuleInterop": true,
     "resolveJsonModule": true,
     "allowSyntheticDefaultImports": true,
     "jsx": "react"
-  }
+  },
+  "exclude": ["./src/app"],
+  "include": ["./src"]
 }
