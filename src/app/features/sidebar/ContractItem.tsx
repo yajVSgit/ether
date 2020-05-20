@@ -11,7 +11,7 @@ const Item = styled.div`
   padding: 2px 4px;
 `;
 
-const ContractItem = ({ name, idx }) => {
+const ContractItem = ({ name, idx = 0 }) => {
   const { setSelectedIdx, selectedIdx } = Contracts.useContainer();
   const isActive = selectedIdx === idx;
 
